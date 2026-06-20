@@ -1,100 +1,103 @@
-TarisBot - Yerel Kripto Botu ve Grid Bot | Self-Hosted Crypto Trading Bot
-TarisBot, Binance spot piyasalarında 7/24 kesintisiz çalışan, tamamen yerel bir kripto botu ve trading bot yazılımıdır. API anahtarlarınız buluta gönderilmez, verileriniz yalnızca sizin kendi cihazınızda kalır. Aylık abonelik ücreti veya komisyon kesintisi bulunmamaktadır.
+# 🤖 TarisBot — Yerel Kripto Botu & Bitcoin Bot
 
-Resmi Web Sitesi: https://tarisbot.com Kurulum Rehberi: https://tarisbot.com/blog
+**TarisBot**, Binance üzerinde 7/24 çalışan, tamamen yerel bir **kripto botu** ve **trading botu** yazılımıdır. API anahtarlarınız buluta gönderilmez, verileriniz sadece sizin cihazınızda kalır.
 
-TarisBot Nedir?
-TarisBot, Binance üzerinde otomatik alım satım yapmak isteyen yatırımcılar için geliştirilmiş yerel bir kripto botu ve yerel grid bot altyapısıdır. Belirlediğiniz strateji ve risk parametrelerine göre borsa fiyat hareketlerini anlık olarak takip eder ve otomatik limit emirleri oluşturur.
+🌐 **Website:** [tarisbot.com](https://tarisbot.com)
+📖 **Blog & Rehberler:** [tarisbot.com/blog](https://tarisbot.com/blog)
 
-Geleneksel bulut tabanlı sistemlerin aksine, bu yerel kripto botu tamamen sizin kendi donanımınızda çalışır. Bu sayede API anahtarlarınız hiçbir harici bulut sunucusuna iletilmez. Güvenli bir yerel grid bot deneyimi yaşamak, finansal varlıklarınızın güvenliği için kritik öneme sahiptir.
+---
 
-Neden Yerel Kripto Botu ve Grid Bot Tercih Edilmeli?
-Otomatik alım satım yaparken güvenlik en önemli konudur. Piyasada yer alan birçok kripto botu platformu, borsa API anahtarlarınızı kendi veri merkezlerinde saklar. Bu durum, veri sızıntısı riskini artırır. Ancak yerel çalışan bir grid bot tercih ettiğinizde bu risk tamamen ortadan kalkar.
+## 🚀 TarisBot Nedir?
 
-Kullanıcıların kendi donanımlarında yerel kripto botu çalıştırmayı tercih etmelerinin temel nedenleri şunlardır:
+TarisBot, **kripto botu** arayanlar için geliştirilmiş, açık kaynak tabanlı bir **bitcoin bot** ve **trading botu** çözümüdür. Piyasa hareketlerini anlık takip ederek önceden belirlediğiniz stratejiye göre otomatik alım satım emirleri gönderir.
 
-Maksimum API Güvenliği: Yerel grid bot sistemlerinde borsa API anahtarlarınız asla bilgisayarınızın dışına çıkmaz.
+Geleneksel **kripto botu** yazılımlarının aksine TarisBot:
+- Bulut sunucusu **gerektirmez**
+- Aylık abonelik **almaz**
+- Kazancınızdan komisyon **kesmez**
+- API anahtarlarınızı **şifreler ve yerel saklar**
 
-Ağ Gecikmesinin Azaltılması: Araya üçüncü taraf bulut sunucuları girmediği için, yerel kripto botu doğrudan borsanın API sunucularıyla haberleşir. Bu sayede yerel grid bot emirleriniz milisaniyeler içinde borsaya iletilir.
+---
 
-Ekstra Maliyetlerin Sıfırlanması: Yerel bir kripto botu kullanırken aylık abonelik ücreti veya elde ettiğiniz kardan komisyon ödemezsiniz. Satın aldığınız yerel grid bot lisansı ömür boyu sizin olur.
+## ✨ Özellikler
 
-Tam Veri Gizliliği: İşlem geçmişiniz, bakiyeleriniz ve aktif stratejileriniz sadece sizin yerel bilgisayarınızda saklanır.
+### 🔒 Güvenlik Önce
+- API anahtarları yalnızca kendi cihazınızda şifrelenmiş olarak saklanır
+- Para çekme (withdrawal) yetkisi hiçbir zaman istenmez
+- Sıfır veri sızıntısı — buluta hiçbir şey gönderilmez
 
-Grid Bot ve DCA Bot Strateji Detayları
-TarisBot, farklı piyasa koşullarına uyum sağlayabilen gelişmiş kripto botu algoritmaları barındırır. Bu algoritmalar içinde en çok tercih edileni yerel grid bot stratejisidir.
+### 📊 Trading Stratejileri
 
-1. Grid Bot Stratejisinin Matematiksel Yapısı
-Yatay veya belirli bir bant aralığında hareket eden piyasalarda en yüksek verimi yerel grid bot stratejisi sunar. Bu stratejide, belirlenen alt ve üst fiyat sınırları eşit aralıklara bölünür.
+#### Grid Bot
+**Grid bot**, fiyatın belirli bir aralıkta yukarı aşağı hareket ettiği piyasalarda kazanç sağlar. Alt sınırdan alır, üst sınırdan satar — bu döngüyü 7/24 tekrarlar. Yatay seyreden piyasalarda en etkili **kripto botu** stratejisidir.
 
-Sistem şu şekilde işler:
+#### DCA Bot (Dolar Maliyet Ortalaması)
+**DCA bot** stratejisi, düşen piyasalarda belirli aralıklarla alım yaparak ortalama maliyeti düşürür. Uzun vadeli **bitcoin bot** kullanıcıları için ideal bir yaklaşımdır.
 
-Alım Emirleri: Fiyat düştükçe, yerel kripto botu önceden belirlenen grid çizgilerine limit alım emirleri gönderir.
-Satım Emirleri: Gerçekleşen her alım emrinin hemen ardından, yerel grid bot bir üst grid çizgisine limit satım emri yerleştirir.
-Sürekli Kar Elde Etme: Fiyat bu aralıkta dalgalandıkça, yerel kripto botu her alım-satım döngüsünden ufak karlar biriktirir.
-Yatış eğilimli piyasalarda yerel grid bot kurulumu, manuel işlemlere kıyasla çok daha yüksek başarı oranına sahiptir.
+### ⚡ ESP32 Donanım Desteği
+TarisBot, avuç içi boyutundaki ESP32-S3 donanımı üzerinde çalışabilen dünyanın ender **kripto botu** yazılımlarından biridir. Sıfır sunucu maliyetiyle fiziksel donanımda **trading botu** çalıştırın.
 
-2. DCA Bot (Dolar Maliyet Ortalaması) Stratejisi
-Düşüş trendindeki piyasalarda ise yerel kripto botu DCA modunu kullanabilir. DCA stratejisi, fiyat düştükçe belirli oranlarda ek alımlar yaparak ortalama maliyeti aşağı çeker. Böylece yerel grid bot işlemlerine başlamadan önce varlık maliyetiniz optimize edilmiş olur.
+### 💰 Sıfır Komisyon
+3Commas, Pionex ve diğer bulut tabanlı **kripto botu** platformları kazancınızdan %0.5–2 komisyon keser. TarisBot ömür boyu lisansla çalışır, hiçbir komisyon alınmaz.
 
-Yerel Grid Bot Kurulumu ve Docker Yapılandırması
-TarisBot yerel kripto botu yazılımını bilgisayarınızda veya sunucunuzda çalıştırmanın en kararlı yolu Docker kullanmaktır. Docker konteyneri içinde izole edilen yerel grid bot, işletim sistemindeki diğer süreçlerden etkilenmeden çalışır.
+---
 
-Docker ile yerel kripto botu kurulumu adımları:
+## 📈 Neden TarisBot?
 
-Adım 1: tarisbot.com adresine giderek güncel yerel grid bot yazılım paketini indirin.
+| Özellik | TarisBot | Bulut Botlar |
+|---------|----------|-------------|
+| Veri güvenliği | ✅ Yerel | ❌ Bulut |
+| Komisyon | ✅ Yok | ❌ %0.5–2 |
+| Aylık ücret | ✅ Yok | ❌ Var |
+| ESP32 desteği | ✅ Var | ❌ Yok |
+| Türkçe arayüz | ✅ Tam | ⚠️ Kısmi |
+| 7/24 çalışma | ✅ Var | ✅ Var |
 
-Adım 2: docker-compose.yml dosyasını bir metin editörüyle açın ve borsa API anahtarlarınızı şifreli formatta tanımlayın.
+---
 
-Adım 3: Terminal veya komut istemcisi üzerinden docker-compose up -d komutunu çalıştırarak yerel kripto botu servisini arka planda başlatın.
+## 🛠️ Kurulum
 
-Adım 4: Tarayıcınızdan localhost adresine bağlanarak yerel grid bot parametrelerinizi görsel arayüz üzerinden tanımlayın.
+### Gereksinimler
+- Binance hesabı
+- Binance API Key (Trade yetkili, withdrawal kapalı)
 
-Kurulum bittikten sonra yerel kripto botu belirlenen aralıklarda alım satım emirlerini borsaya iletmeye başlayacaktır.
+### Adımlar
+1. [tarisbot.com](https://tarisbot.com) adresine gidin
+2. Panele giriş yapın
+3. Binance API anahtarınızı girin
+4. Grid bot veya DCA stratejinizi seçin
+5. Botu başlatın — gerisi otomatik!
 
-ESP32-S3 ile Mikrodenetleyici Üzerinde Kripto Botu İşletimi
-Sürekli açık kalan bilgisayarların elektrik tüketimi, yerel kripto botu kullanan yatırımcılar için bir maliyet unsurudur. TarisBot, bu sorunu çözmek için mikrodenetleyici desteği sunan nadir yerel grid bot yazılımlarından biridir.
+📖 Detaylı kurulum rehberi: [tarisbot.com/blog/tarisbot-ile-otomatik-kripto-ticareti](https://tarisbot.com/blog/tarisbot-ile-otomatik-kripto-ticareti)
 
-ESP32-S3 üzerinde çalışan yerel kripto botu özellikleri:
+---
 
-Düşük Güç Tüketimi: Cihaz sadece 5W altında enerji harcayarak yerel grid bot işlemlerini 7/24 yürütebilir.
-Fiziksel İzolasyon: İşletim sistemi bulunmayan bu donanım üzerinde çalışan yerel kripto botu, dışarıdan gelebilecek siber saldırılara karşı tamamen korunaklıdır.
-Kolay Kurulum: ESP32 donanımınızı USB üzerinden güç kaynağına bağlamanız, yerel grid bot yazılımının aktif olması için yeterlidir.
-Bu donanım çözümü, sunucu maliyeti ödemek istemeyen kullanıcılar için yerel kripto botu çalıştırmayı son derece pratik hale getirir.
+## 📚 Blog Yazıları & Rehberler
 
-Kripto Botu Güvenliği ve API Anahtarlarının Korunması
-Otomatik ticaret sistemlerinde güvenlik açıkları genellikle kullanıcı hatalarından veya yanlış API yapılandırmalarından kaynaklanır. Güvenli bir yerel grid bot işletimi için şu güvenlik kurallarına uymalısınız:
+- 🔹 [Kripto Botu Nedir? Nasıl Çalışır?](https://tarisbot.com/blog/kripto-botu-nedir-nasil-calisir)
+- 🔹 [Trading Bot Nedir, Avantajları Nelerdir?](https://tarisbot.com/blog/trading-bot-nedir-avantajlari)
+- 🔹 [Grid Bot Nedir? Nasıl Kullanılır?](https://tarisbot.com/blog/grid-trading-nedir)
+- 🔹 [DCA Bot Stratejisi Nedir?](https://tarisbot.com/blog/dca-bot-stratejisi-nedir)
+- 🔹 [Kripto Botu Güvenli mi? 2026 Rehberi](https://tarisbot.com/blog/docker-vs-bulut-ticareti)
+- 🔹 [Binance API Key Nasıl Alınır?](https://tarisbot.com/blog/binance-api-key-alma)
+- 🔹 [Ücretsiz Kripto Botu vs Ücretli](https://tarisbot.com/blog/ucretsiz-kripto-botu-vs-ucretli)
+- 🔹 [Binance için En İyi Kripto Botu Nasıl Seçilir?](https://tarisbot.com/blog/en-iyi-kripto-botu)
 
-Sınırlı Yetki Verme: API anahtarınızı oluştururken sadece Spot İşlemler yetkisini aktif hale getirin. Para Çekme iznini kesinlikle kapalı tutun. Yerel kripto botu sadece ticaret yapabilmelidir.
-IP Sınırlandırması: API anahtarınızı borsa panelinden sadece kendi ev veya ofis IP adresinize bağlayın. Böylece yerel grid bot dışındaki harici erişim istekleri borsa tarafından reddedilir.
-Şifrelenmiş Depolama: API anahtarlarınızı bilgisayarınızda düz metin olarak saklamayın. TarisBot, borsa bağlantı verilerini şifreli veritabanında tutarak yerel kripto botu güvenliğini en üst seviyeye taşır.
-Güvenliğine özen gösterilmemiş bir kripto botu, piyasa risklerinden daha büyük bir finansal tehlike oluşturabilir. Bu yüzden yerel grid bot kurulumunuzda güvenlik ayarlarını eksiksiz tamamlamalısınız.
+---
 
-TarisBot Grid Bot Arayüzü ve Gelişmiş Dashboard Özellikleri
-TarisBot, terminal tabanlı karmaşık sistemlerin aksine, tarayıcınız üzerinden erişebileceğiniz modern bir yerel kripto botu kontrol paneli (dashboard) sunar.
+## 🔑 Anahtar Kelimeler
 
-Yerel grid bot kontrol paneli üzerinden takip edebileceğiniz veriler:
+`kripto botu` `bitcoin bot` `trading botu` `grid bot` `dca bot` `binance botu` `otomatik kripto alım satım` `kripto trading botu` `ücretsiz kripto botu` `binance otomatik al sat robotu` `kripto botu 2026` `yerel trading botu`
 
-Portföy Durumu: Toplam bakiyeniz, serbest bakiyeniz ve aktif yerel grid bot emirlerinde kilitli olan fon miktarınız.
-Canlı PNL Takibi: Günlük, haftalık ve toplam kar/zarar durumunuzun grafiksel gösterimi yerel kripto botu paneli üzerinden anlık güncellenir.
-Emir İzleme: Borsadaki açık emirlerinizin derinlik haritası üzerindeki konumları ve anlık gerçekleşme durumları yerel grid bot ekranında izlenebilir.
-Detaylı Log Sistemi: Botun arka planda gerçekleştirdiği tüm kontroller, API istekleri ve hata kayıtları anlık olarak yerel kripto botu paneli üzerinden takip edilebilir.
-Görsel dashboard ekranı sayesinde yerel grid bot süreçlerinizi çok daha rahat yönetebilirsiniz.
+---
 
-Karşılaştırma Analizi: Bulut Platformları ve TarisBot Yerel Kripto Botu
-Ozellik	Bulut Tabanli Platformlar	TarisBot Yerel Kripto Botu
-API Guvenligi	Riskli - API anahtarlari bulut sunucuda saklanir	Guvenli - API anahtarlari yerel diskte saklanir
-Aylik Ucret	Var - Surekli abonelik aidati odenir	Yok - Tek seferlik lisans alinir
-Kar Payi Komisyonu	Var - Kazancinizdan pay kesilir	Yok - Kazancinizin tamami size kalir
-Donanim Secenegi	Sadece bulut sunucu	PC, Yerel Sunucu veya ESP32 Donanimi
-Islem Gecikmesi	Yuksek - Araci sunucu nedeniyle gecikme olur	Dusuk - Dogrudan borsa API sunucusu ile haberlesir
-Bu tablo, neden yerel bir kripto botu ve yerel bir grid bot seçmeniz gerektiğini açıkça göstermektedir.
+## 🌐 Bağlantılar
 
-Sonuç ve Yasal Uyarı
-Bulut sistemlerinin getirdiği güvenlik risklerini üstlenmek yerine kendi sunucunuzda çalışan yerel bir kripto botu kurmak en akılcı yaklaşımdır. TarisBot, sunduğu gelişmiş yerel grid bot algoritmaları, donanım dostu yapısı ve yüksek güvenlik önlemleriyle profesyonel yatırımcıların ihtiyaçlarını karşılar.
+- 🌍 Website: [https://tarisbot.com](https://tarisbot.com)
+- 📖 Blog: [https://tarisbot.com/blog](https://tarisbot.com/blog)
+- ⚡ ESP32: [https://tarisbot.com/esp32.html](https://tarisbot.com/esp32.html)
+- 📊 Canlı Panel: [https://tarisbot.com/dashboard](https://tarisbot.com/dashboard)
 
-Yatırım yaparken finansal piyasaların risk içerdiğini unutmamak gerekir. Hiçbir yerel kripto botu tek başına kesin kar garantisi veremez. Doğru risk yönetimi ve optimize edilmiş bir grid bot stratejisiyle finansal hedeflerinize daha planlı bir şekilde ulaşabilirsiniz.
+---
 
-TarisBot dökümantasyonunu incelemek, yerel kurulum rehberlerine göz atmak ve yazılımı edinmek için resmi web sitemizi ziyaret edin: https://tarisbot.com
-
-Kendi yerel sunucunuzda veya donanımınızda kripto botu çalıştırma deneyimlerinizi ve yerel grid bot optimizasyon önerilerinizi yorumlar bölümünde paylaşabilirsiniz.
+> **TarisBot** — Kendi Borsanda, Kendi Kurallarınla. Tamamen yerel, sıfır veri sızıntısı, sıfır komisyon.
